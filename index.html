@@ -4,15 +4,149 @@
 
 <head>
 
-    <title>Amna The Best</title>
+<title>Untuk Amna ❤️</title>
+
+<style>
+
+body{
+
+font-family:Arial,sans-serif;
+
+background:#ffeef5;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+h1{
+
+color:#ff4081;
+
+}
+
+.card{
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+max-width:600px;
+
+margin:auto;
+
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+
+}
+
+button{
+
+background:#ff4081;
+
+color:white;
+
+border:none;
+
+padding:10px 20px;
+
+border-radius:10px;
+
+font-size:16px;
+
+margin-top:10px;
+
+}
+
+button:hover{
+
+cursor:pointer;
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-    <h1>🌟 Amna The Best 🌟</h1>
+<div class="card">
 
-    <p>Kuiz harian untuk Amna.</p>
+<h1>🌸 Untuk Amna 🌸</h1>
+
+<p>
+
+Amna, Ayah sayang Amna sangat-sangat. ❤️
+
+</p>
+
+<p>
+
+Walau apa pun yang berlaku, Amna tetap anak yang kuat,
+
+baik hati dan istimewa.
+
+</p>
+
+<p>
+
+Jangan putus asa. Setiap hari adalah peluang baru untuk
+
+jadi lebih hebat daripada semalam.
+
+</p>
+
+<hr>
+
+<h2>🎯 Kuiz Amna</h2>
+
+<p>Siapa yang paling sayang Amna?</p>
+
+<input type="radio" name="q1" value="0"> Kucing<br>
+
+<input type="radio" name="q1" value="0"> Dinosaur<br>
+
+<input type="radio" name="q1" value="1"> Ayah ❤️<br><br>
+
+<button onclick="checkQuiz()">Semak Jawapan</button>
+
+<h3 id="result"></h3>
+
+</div>
+
+<script>
+
+function checkQuiz(){
+
+let score=0;
+
+let answer=document.querySelector('input[name="q1"]:checked');
+
+if(answer){
+
+score+=parseInt(answer.value);
+
+}
+
+if(score==1){
+
+document.getElementById("result").innerHTML=
+
+"🥰 Betul! Ayah sayang Amna sangat-sangat!";
+
+}else{
+
+document.getElementById("result").innerHTML=
+
+"😊 Cuba lagi ya Amna!";
+
+}
+
+}
+
+</script>
 
 </body>
 
